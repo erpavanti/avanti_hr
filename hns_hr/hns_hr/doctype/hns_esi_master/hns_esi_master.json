@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-03 18:34:29.225017",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee_esi_per_salary",
+  "company_esi_per_salary",
+  "effective_date",
+  "amount",
+  "column_break_uwzb",
+  "earning_salary",
+  "basic_salary"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee_esi_per_salary",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Employee ESI % Per Salary",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company_esi_per_salary",
+   "fieldtype": "Float",
+   "label": "Company ESI % Per Salary",
+   "precision": "2"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Effective Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_uwzb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "earning_salary",
+   "fieldtype": "Check",
+   "label": "Earning Salary"
+  },
+  {
+   "default": "0",
+   "fieldname": "basic_salary",
+   "fieldtype": "Check",
+   "label": "Basic Salary"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-30 15:47:02.397781",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns ESI Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

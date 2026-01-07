@@ -1,0 +1,158 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "creation": "2023-12-23 14:31:50.550829",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "activity",
+  "project_code",
+  "project",
+  "employee_code",
+  "workers",
+  "duration",
+  "time",
+  "duration_in_seconds",
+  "key_board_hit",
+  "mouse_clicks",
+  "screenshot_count",
+  "start_time",
+  "end_time",
+  "mode"
+ ],
+ "fields": [
+  {
+   "fieldname": "activity",
+   "fieldtype": "Small Text",
+   "label": "Activity"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Project "
+  },
+  {
+   "fieldname": "workers",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Employee"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Time",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Data",
+   "label": "Time"
+  },
+  {
+   "fieldname": "duration_in_seconds",
+   "fieldtype": "Int",
+   "label": "Duration in Seconds"
+  },
+  {
+   "fieldname": "key_board_hit",
+   "fieldtype": "Int",
+   "label": "Key Board Hit"
+  },
+  {
+   "fieldname": "mouse_clicks",
+   "fieldtype": "Int",
+   "label": "Mouse Clicks"
+  },
+  {
+   "fieldname": "screenshot_count",
+   "fieldtype": "Int",
+   "label": "Screenshot Count"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Data",
+   "label": "Mode"
+  },
+  {
+   "fieldname": "project_code",
+   "fieldtype": "Link",
+   "label": "Project Code",
+   "options": "Project"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Link",
+   "label": "Employee Code",
+   "options": "Employee"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:37:44.655599",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Timesheet Tracker",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "workers",
+ "track_changes": 1
+}

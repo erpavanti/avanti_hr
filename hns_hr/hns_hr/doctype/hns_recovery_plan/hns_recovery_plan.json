@@ -1,0 +1,174 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:{employee}",
+ "creation": "2025-10-03 09:52:29.938320",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "date",
+  "frequency",
+  "employee",
+  "column_break_fywe",
+  "status",
+  "installment_amount",
+  "employee_name",
+  "section_break_rsji",
+  "payment_doctype",
+  "column_break_nxzy",
+  "payment_link",
+  "column_break_cqjz",
+  "ded_date",
+  "column_break_wipo",
+  "ded_amt",
+  "section_break_kjub",
+  "reference_doctype",
+  "column_break_utme",
+  "ref_recovery_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Series",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date"
+  },
+  {
+   "fieldname": "installment_amount",
+   "fieldtype": "Float",
+   "label": "Installment Amount",
+   "precision": "2"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Frequency",
+   "options": "Monthly\nSingle\nQuarterly"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nDeactive\nRecovered"
+  },
+  {
+   "fieldname": "ded_amt",
+   "fieldtype": "Float",
+   "label": "Ded Amt ",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ded_date",
+   "fieldtype": "Date",
+   "label": "Ded Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_link",
+   "fieldtype": "Dynamic Link",
+   "label": "Payment Link",
+   "options": "payment_doctype",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_fywe",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rsji",
+   "fieldtype": "Section Break",
+   "label": "Payment Details"
+  },
+  {
+   "fieldname": "column_break_cqjz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_wipo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_kjub",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference Doctype",
+   "options": "Hns Loan Master",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "payment_doctype",
+   "fieldtype": "Select",
+   "label": "Payment DocType",
+   "link_filters": "[[\"DocType\",\"name\",\"in\",[\"Payment Entry\",\"Journal Entry\"]]]",
+   "options": "\nPayment Entry\nJournal Entry\nAdditional Salary"
+  },
+  {
+   "fieldname": "column_break_nxzy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_utme",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ref_recovery_id",
+   "fieldtype": "Link",
+   "label": "Ref Recovery Id",
+   "options": "Hns Recovery Plan"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-01 14:56:46.110125",
+ "modified_by": "hardnsoft.siddharthd@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Recovery Plan",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

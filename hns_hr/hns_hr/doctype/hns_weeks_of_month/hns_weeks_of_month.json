@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "autoname": "field:number",
+ "creation": "2024-02-01 14:51:22.634802",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "number"
+ ],
+ "fields": [
+  {
+   "fieldname": "number",
+   "fieldtype": "Data",
+   "label": "Number",
+   "precision": "0",
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:37:44.453401",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Weeks Of Month",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Administrator",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

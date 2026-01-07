@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "creation": "2023-10-11 10:56:49.819882",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "from_date",
+  "publice_holiday",
+  "column_break_motpw",
+  "to_date",
+  "section_break_yjvr8",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "column_break_motpw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "publice_holiday",
+   "fieldtype": "Data",
+   "label": "Publice Holiday"
+  },
+  {
+   "fieldname": "section_break_yjvr8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Public Holiday Item",
+   "options": "Public Holiday Item"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:37:44.263580",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "HNS HR",
+ "name": "Public Holiday",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

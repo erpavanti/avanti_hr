@@ -1,0 +1,63 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-17 14:55:07.290822",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "salary_component",
+  "percentage",
+  "base_on",
+  "amount",
+  "type"
+ ],
+ "fields": [
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "precision": "2"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Earning\nDeduction"
+  },
+  {
+   "fieldname": "salary_component",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Component",
+   "options": "Salary Component"
+  },
+  {
+   "fieldname": "percentage",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Percentage",
+   "precision": "2"
+  },
+  {
+   "fieldname": "base_on",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Base On"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-02-08 16:19:33.509749",
+ "modified_by": "hns.rajeev@gmail.com",
+ "module": "HNS HR",
+ "name": "Job Offer CTC Breakup",
+ "owner": "hns.rajeev@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

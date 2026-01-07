@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include hns_hr *.css
+recursive-include hns_hr *.csv
+recursive-include hns_hr *.html
+recursive-include hns_hr *.ico
+recursive-include hns_hr *.js
+recursive-include hns_hr *.json
+recursive-include hns_hr *.md
+recursive-include hns_hr *.png
+recursive-include hns_hr *.py
+recursive-include hns_hr *.svg
+recursive-include hns_hr *.txt
+recursive-exclude hns_hr *.pyc

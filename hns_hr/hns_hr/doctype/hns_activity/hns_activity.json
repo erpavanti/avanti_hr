@@ -1,0 +1,141 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2023-09-19 12:07:21.047377",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "task",
+  "date",
+  "detail",
+  "cat",
+  "status",
+  "followup_date",
+  "followup_by",
+  "followup_priority",
+  "activity_by",
+  "email_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "read_only": 1
+  },
+  {
+   "fieldname": "task",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Task",
+   "options": "Task",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Activity Date"
+  },
+  {
+   "fieldname": "detail",
+   "fieldtype": "Long Text",
+   "in_list_view": 1,
+   "label": "Detail",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "cat",
+   "fieldtype": "Link",
+   "label": "Category",
+   "options": "Activity Category"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nWorking\nPending Review\nOverdue\nTemplate\nCompleted\nCancelled\nSuspended"
+  },
+  {
+   "fieldname": "followup_date",
+   "fieldtype": "Date",
+   "label": "Follow up Date"
+  },
+  {
+   "fieldname": "followup_by",
+   "fieldtype": "Link",
+   "label": "Follow Up By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "followup_priority",
+   "fieldtype": "Select",
+   "label": "Follow Up Priority",
+   "options": "Low\nHigh\nMedium\nUrgent"
+  },
+  {
+   "fieldname": "activity_by",
+   "fieldtype": "Link",
+   "label": "Activity By",
+   "options": "User"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email_ID"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-09-08 16:31:12.575005",
+ "modified_by": "hns.alpa@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Activity",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

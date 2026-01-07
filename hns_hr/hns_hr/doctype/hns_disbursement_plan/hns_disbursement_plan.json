@@ -1,0 +1,146 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:{employee}",
+ "creation": "2025-10-03 11:22:07.936648",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "plan_date",
+  "frequency",
+  "employee",
+  "column_break_rryr",
+  "status",
+  "amount_disbursed",
+  "employee_name",
+  "section_break_mumg",
+  "accounts_payment_link",
+  "column_break_ohio",
+  "actual_date",
+  "column_break_chrk",
+  "actual_amt",
+  "section_break_fluc",
+  "reference_doctype"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Series",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plan_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Plan Date"
+  },
+  {
+   "fieldname": "amount_disbursed",
+   "fieldtype": "Float",
+   "label": "Amount Disbursed"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Frequency",
+   "options": "Monthly\nFreeform\nMANUAL"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nDeactive"
+  },
+  {
+   "fieldname": "actual_amt",
+   "fieldtype": "Float",
+   "label": "Actual Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_date",
+   "fieldtype": "Date",
+   "label": "Actual Date ",
+   "read_only": 1
+  },
+  {
+   "fieldname": "accounts_payment_link",
+   "fieldtype": "Link",
+   "label": "Accounts Payment Link",
+   "link_filters": "[[\"Journal Entry\",\"docstatus\",\"=\",\"1\"]]",
+   "options": "Journal Entry"
+  },
+  {
+   "fieldname": "column_break_rryr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_mumg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ohio",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_chrk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_fluc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference Doctype",
+   "options": "Hns Loan Master",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-26 14:42:31.708688",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Disbursement Plan",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

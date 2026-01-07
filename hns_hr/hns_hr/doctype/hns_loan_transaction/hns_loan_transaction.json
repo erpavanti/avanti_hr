@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "Loan-Transaction-.####",
+ "creation": "2025-07-25 16:54:03.889892",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_vorr",
+  "hns_loan_master",
+  "date",
+  "disbursement_plan",
+  "column_break_vxri",
+  "mode",
+  "transaction_type",
+  "amount",
+  "amended_from",
+  "hns_site_location"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_vorr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hns_loan_master",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Hns Loan Master",
+   "options": "Hns Loan Master",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "transaction_type",
+   "fieldtype": "Select",
+   "label": "Transaction Type",
+   "options": "\nDisbursement\nRecovery",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode",
+   "options": "\nManually\nPayroll",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount",
+   "precision": "0",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_vxri",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "disbursement_plan",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Disbursement Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Loan Transaction",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "hns_site_location",
+   "fieldtype": "Data",
+   "label": "HNS Site Location",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-22 10:22:06.086864",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Loan Transaction",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

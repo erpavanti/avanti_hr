@@ -1,0 +1,30 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2024-09-04 14:45:21.298971",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "javascript": "frappe.query_reports['Employee Checkin Data Update Tool'] = {\r\n    \"filters\": [\r\n        {\r\n            fieldname: \"from_date\",\r\n            label: \"From Date\",\r\n            fieldtype: \"Date\",\r\n            default: frappe.datetime.month_start(),\r\n            reqd : 1,\r\n        },\r\n        {\r\n            fieldname: \"upto_date\",\r\n            label: \"Upto Date\",\r\n            fieldtype: \"Date\",\r\n            default: frappe.datetime.get_today(),\r\n            reqd : 1,\r\n        },\r\n        {\r\n            fieldname: \"employee\",\r\n            label: \"Employee\",\r\n            fieldtype: \"Link\",\r\n            options: \"Employee\",\r\n            reqd : 1,\r\n        },\r\n    ]\r\n}",
+ "letter_head": "",
+ "letterhead": null,
+ "modified": "2025-03-10 17:57:07.252317",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Employee Checkin Data Update Tool",
+ "owner": "hns.nakibgarana@gmail.com",
+ "prepared_report": 0,
+ "ref_doctype": "Hns Employee Checkin Summary",
+ "report_name": "Employee Checkin Data Update Tool",
+ "report_script": "def create_cols(fld_name,fld_label,fld_type,align,width,precision=2,fld_opt='') :\r\n    tmp_columns = [\r\n          {\r\n            'fieldname': fld_name,\r\n            'label': _(fld_label),\r\n            'fieldtype': str(fld_type),\r\n            'align': align,\r\n            'width': width,\r\n            'precision': precision,\r\n            'options': fld_opt\r\n          },\r\n    ]\r\n    return tmp_columns\r\n    \r\nreport_columns = []\r\nreport_columns = report_columns+create_cols(\"employee_name\",\"Employee\",'data','left',150)\r\nreport_columns = report_columns+create_cols(\"date\",\"Date\",'date','left',120)\r\nreport_columns = report_columns+create_cols(\"log_type\",\"Log Type\",'data','left',120)\r\nreport_columns = report_columns+create_cols(\"first_in\",\"First In\",'time','right',120)\r\nreport_columns = report_columns+create_cols(\"last_out\",\"Last Out\",'time','right',120)\r\nreport_columns = report_columns+create_cols(\"late_in\",\"Late In\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"early_out\",\"Early Out\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"present_hours\",\"Present Hours\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"short_min\",\"Short Min\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"overtime_hours\",\"Requested Overtime\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"actual_overtime_hours\",\"Actual Overtime\",'Float','right',120)\r\nreport_columns = report_columns+create_cols(\"approved_overtime_hours\",\"Approved Overtime\",'Float','right',120)\r\n\r\nfilt_fdat = filters.from_date\r\nfilt_tdat = filters.upto_date\r\nfilt_employee = filters.employee\r\nfinal_data = []\r\n\r\nif filt_employee:\r\n    hns.hns_emp_checkin_summary(filt_fdat, filt_tdat, \"\", filt_employee)\r\nelse:\r\n    hns.hns_emp_checkin_summary(filt_fdat, filt_tdat)\r\n\r\nsummary_fields = [\r\n    \"employee_code\", \"employee_name\",\r\n    \"date\", \"log_type\",\r\n    \"first_in\", \"last_out\",\r\n    \"late_in\", \"early_out\",\r\n    \"present_hours\", \"short_min\",\r\n    \"overtime_hours\", \"actual_overtime_hours\",\r\n    \"approved_overtime_hours\"\r\n]\r\n\r\nsummary_filter = {\r\n    \"date\" : ['between', [filt_fdat, filt_tdat]],\r\n    \"employee_code\" : filt_employee\r\n}\r\n\r\nfinal_data = frappe.get_all(\"Hns Employee Checkin Summary\",filters=summary_filter, fields=summary_fields, order_by='date asc, employee_code asc')\r\n\r\ndata = report_columns,final_data",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

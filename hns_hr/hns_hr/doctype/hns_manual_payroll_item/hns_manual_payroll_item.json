@@ -1,0 +1,422 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-05 10:15:37.495779",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "salary_type",
+  "basic",
+  "work_days",
+  "present",
+  "present_amount",
+  "incentive_point",
+  "incentive_rate",
+  "incentive_amt",
+  "gross_salary",
+  "over_time",
+  "over_time_amount",
+  "gross",
+  "pf",
+  "esic",
+  "ptax",
+  "column_break_yosx",
+  "tds",
+  "additional_amt",
+  "additional_amt_2",
+  "additional_amt_3",
+  "additional_amt_4",
+  "additional_amt_5",
+  "deduction_amt",
+  "deduction_amt_2",
+  "deduction_amt_3",
+  "deduction_amt_4",
+  "deduction_amt_5",
+  "leave",
+  "lwp",
+  "penalty_days",
+  "net_salary",
+  "earning",
+  "deduction",
+  "column_break_uncm",
+  "full_loan_amount",
+  "recovery_installment",
+  "recovery_plan",
+  "recovery_plan_date",
+  "bonus",
+  "ref_ern_id",
+  "ref_ded_id",
+  "salary_structure",
+  "hns_cheque_no",
+  "section_break_kwob",
+  "earning_html",
+  "column_break_rmaj",
+  "deduction_html"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "Monthly",
+   "fetch_from": "employee.custom_salary_type",
+   "fieldname": "salary_type",
+   "fieldtype": "Select",
+   "label": "Salary Type",
+   "options": "Monthly\nDaily",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "basic",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Salary",
+   "precision": "2",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "present",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Present",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "gross",
+   "fieldtype": "Float",
+   "label": "Gross Amount",
+   "precision": "2",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_yosx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "esic",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Esic",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "pf",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "PF",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "ptax",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Ptax",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "tds",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "TDS"
+  },
+  {
+   "columns": 1,
+   "fieldname": "net_salary",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Net Salary",
+   "precision": "2",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_amt",
+   "fieldtype": "Float",
+   "label": "Additional Amt",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "deduction_amt",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduction Amt",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "work_days",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Work Days",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "leave",
+   "fieldtype": "Float",
+   "label": "Leave",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "lwp",
+   "fieldtype": "Float",
+   "label": "LWP",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "penalty_days",
+   "fieldtype": "Int",
+   "label": "Penalty Days"
+  },
+  {
+   "columns": 1,
+   "fieldname": "incentive_point",
+   "fieldtype": "Int",
+   "label": "Incentive Point"
+  },
+  {
+   "columns": 1,
+   "fieldname": "incentive_amt",
+   "fieldtype": "Float",
+   "label": "Incentive Amt",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "employee.custom_incentive_rate",
+   "fieldname": "incentive_rate",
+   "fieldtype": "Float",
+   "label": "Incentive Rate",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "present_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Present Amount",
+   "precision": "2",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_amt_2",
+   "fieldtype": "Float",
+   "label": "Additional Amt 2",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_amt_3",
+   "fieldtype": "Float",
+   "label": "Additional Amt 3",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_amt_4",
+   "fieldtype": "Float",
+   "label": "Additional Amt 4",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_amt_5",
+   "fieldtype": "Float",
+   "label": "Additional Amt 5",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "deduction_amt_2",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 2",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "deduction_amt_3",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 3",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "deduction_amt_4",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 4",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "deduction_amt_5",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 5",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_uncm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "full_loan_amount",
+   "fieldtype": "Data",
+   "label": "Full Loan Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "recovery_installment",
+   "fieldtype": "Data",
+   "label": "Recovery Installment",
+   "read_only": 1
+  },
+  {
+   "fieldname": "recovery_plan",
+   "fieldtype": "Link",
+   "label": " Recovery Plan",
+   "options": "Hns Recovery Plan",
+   "read_only": 1
+  },
+  {
+   "fieldname": "recovery_plan_date",
+   "fieldtype": "Date",
+   "label": "Recovery Plan Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "over_time",
+   "fieldtype": "Float",
+   "label": "Over Time Hours",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "over_time_amount",
+   "fieldtype": "Float",
+   "label": "Over Time Amount",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "gross_salary",
+   "fieldtype": "Float",
+   "label": "Gross Salary",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bonus",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Bonus"
+  },
+  {
+   "fieldname": "earning",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Earning"
+  },
+  {
+   "fieldname": "deduction",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Deduction"
+  },
+  {
+   "fieldname": "earning_html",
+   "fieldtype": "HTML",
+   "label": "Earning Html"
+  },
+  {
+   "fieldname": "deduction_html",
+   "fieldtype": "HTML",
+   "label": "Deduction Html"
+  },
+  {
+   "fieldname": "section_break_kwob",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_rmaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ref_ern_id",
+   "fieldtype": "Link",
+   "label": "Ref ERN Id",
+   "no_copy": 1,
+   "options": "Hns Earning and  Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ref_ded_id",
+   "fieldtype": "Link",
+   "label": "Ref DED Id",
+   "no_copy": 1,
+   "options": "Hns Earning and  Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "salary_structure",
+   "fieldtype": "Link",
+   "label": "Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1
+  },
+  {
+   "fieldname": "hns_cheque_no",
+   "fieldtype": "Link",
+   "label": "Hns Cheque No",
+   "options": "Hns Cheque Book Register"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-26 18:06:47.356317",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Manual Payroll Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

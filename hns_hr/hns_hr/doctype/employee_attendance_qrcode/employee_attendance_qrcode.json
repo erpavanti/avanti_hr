@@ -1,0 +1,168 @@
+{
+ "actions": [],
+ "autoname": "autoincrement",
+ "creation": "2023-07-20 18:21:15.548333",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "mode",
+  "employee",
+  "a",
+  "remark",
+  "log_type",
+  "ref_img",
+  "employee_image",
+  "check_inout",
+  "column_break_kecae",
+  "today_late",
+  "in_office",
+  "column_break_hdghf",
+  "present",
+  "out_office",
+  "absent",
+  "column_break_02x5f",
+  "section_break_jffko",
+  "details"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Data",
+   "label": "Employee",
+   "options": "Barcode"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "label": "Details",
+   "options": "Employee Attendance QRCode Item",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hdghf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jffko",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "log_type",
+   "fieldtype": "Select",
+   "label": "Log Type",
+   "options": "IN\nOUT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_image",
+   "fieldtype": "Attach Image",
+   "label": "employee_image",
+   "max_height": "50px",
+   "width": "50px"
+  },
+  {
+   "fieldname": "ref_img",
+   "fieldtype": "Image",
+   "label": "ref_img",
+   "options": "employee_image"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "HTML",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "HTML",
+   "label": "Mode"
+  },
+  {
+   "fieldname": "a",
+   "fieldtype": "Button",
+   "label": "."
+  },
+  {
+   "fieldname": "check_inout",
+   "fieldtype": "Button",
+   "label": "Check In"
+  },
+  {
+   "fieldname": "today_late",
+   "fieldtype": "Table",
+   "label": "Today Late",
+   "options": "Today Late"
+  },
+  {
+   "fieldname": "in_office",
+   "fieldtype": "Table",
+   "label": "In Office",
+   "options": "In Office"
+  },
+  {
+   "fieldname": "out_office",
+   "fieldtype": "Table",
+   "label": "Out Office",
+   "options": "Out Office"
+  },
+  {
+   "fieldname": "absent",
+   "fieldtype": "Table",
+   "label": "Absent",
+   "options": "Absent"
+  },
+  {
+   "fieldname": "present",
+   "fieldtype": "Table",
+   "label": "Present",
+   "options": "Present"
+  },
+  {
+   "fieldname": "column_break_kecae",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_02x5f",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "image_field": "employee_image",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:37:43.632942",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "HNS HR",
+ "name": "Employee Attendance QRCode",
+ "naming_rule": "Autoincrement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

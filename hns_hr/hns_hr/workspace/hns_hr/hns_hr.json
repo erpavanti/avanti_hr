@@ -1,0 +1,51 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"8PbZsLv5fG\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">HNS HR</span>\",\"col\":12}},{\"id\":\"EXAhVVx1Md\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Hns Manual Payroll\",\"col\":3}},{\"id\":\"hofmT5hpiH\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Department Category\",\"col\":3}},{\"id\":\"GQsoCc7N8l\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Employee Attendance QRCode\",\"col\":3}}]",
+ "creation": "2023-06-21 16:12:30.010872",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "customer",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "HNS HR",
+ "links": [],
+ "modified": "2025-07-28 18:12:39.051575",
+ "modified_by": "hns.alpesh@gmail.com",
+ "module": "HNS HR",
+ "name": "HNS HR",
+ "number_cards": [],
+ "owner": "hns.nakibgarana@gmail.com",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 35.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Employee Attendance QRCode",
+   "link_to": "Employee Attendance QRCode",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Hns Manual Payroll",
+   "link_to": "Hns Manual Payroll",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Department Category",
+   "link_to": "Department Category",
+   "type": "DocType"
+  }
+ ],
+ "title": "HNS HR"
+}

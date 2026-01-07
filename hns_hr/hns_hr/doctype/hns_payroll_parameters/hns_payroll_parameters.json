@@ -1,0 +1,185 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{category_name} Parameter",
+ "creation": "2025-01-18 11:50:12.112337",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "payroll_category",
+  "disable",
+  "holiday_by_dedu",
+  "columnbreak1",
+  "start_date",
+  "category_name",
+  "apply_sandwich_weekoffholiday",
+  "cutoff_time_details",
+  "late_in_threshold",
+  "early_out_threshold",
+  "working_minute_threshold",
+  "columnbreak2",
+  "penalty_days",
+  "penalty_type",
+  "penalty_grace_mode",
+  "parameter_penalty",
+  "penalty_details",
+  "parameter_timing",
+  "details"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payroll_category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Payroll Category",
+   "no_copy": 1,
+   "options": "Hns Analytics Master",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "default": "0",
+   "fieldname": "late_in_threshold",
+   "fieldtype": "Float",
+   "label": "Late In Threshold (In Min)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "parameter_timing",
+   "fieldtype": "Section Break",
+   "label": "Parameter Timing"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "no_copy": 1,
+   "options": "Hns Payroll Parameter Detail"
+  },
+  {
+   "fieldname": "cutoff_time_details",
+   "fieldtype": "Section Break",
+   "hidden": 1,
+   "label": "Cutoff Timing Details"
+  },
+  {
+   "fieldname": "columnbreak1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "early_out_threshold",
+   "fieldtype": "Float",
+   "label": "Early Out Threshold (In Min)"
+  },
+  {
+   "default": "0",
+   "fieldname": "working_minute_threshold",
+   "fieldtype": "Float",
+   "label": "Working Minute Threshold (In Min)",
+   "precision": "2"
+  },
+  {
+   "fieldname": "columnbreak2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "penalty_days",
+   "fieldtype": "Int",
+   "label": "Penalty Days"
+  },
+  {
+   "default": "Half Day",
+   "fieldname": "penalty_type",
+   "fieldtype": "Select",
+   "label": "Deduction Penalty Type",
+   "options": "Full Day\nThree Fourth Day\nHalf Day\nQuarter Day"
+  },
+  {
+   "fetch_from": "payroll_category.short_name",
+   "fieldname": "category_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Category Name",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "default": "Penalty Every Recurrence",
+   "fieldname": "penalty_grace_mode",
+   "fieldtype": "Select",
+   "label": "Penalty Grace Mode",
+   "options": "Penalty Every Recurrence\nPenalty Again After Every Threshold\nGrace Penalty After Recurrence"
+  },
+  {
+   "fieldname": "parameter_penalty",
+   "fieldtype": "Section Break",
+   "label": "Penalty Details"
+  },
+  {
+   "fieldname": "penalty_details",
+   "fieldtype": "Table",
+   "options": "Hns Payroll Penalty Detail"
+  },
+  {
+   "default": "0",
+   "fieldname": "holiday_by_dedu",
+   "fieldtype": "Check",
+   "label": "Bypass Deduction if Holiday"
+  },
+  {
+   "default": "0",
+   "fieldname": "apply_sandwich_weekoffholiday",
+   "fieldtype": "Check",
+   "label": "Apply Sandwich Weekoff/Holiday"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-26 17:32:33.235340",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Payroll Parameters",
+ "naming_rule": "Expression",
+ "owner": "hns.rajeev@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

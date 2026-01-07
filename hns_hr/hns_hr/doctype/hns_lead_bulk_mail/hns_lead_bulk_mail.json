@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-12-28 11:15:05.997445",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_xilt",
+  "news_letter",
+  "section_break_zetf",
+  "hns_bulk_lead_details"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_xilt",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "news_letter",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "News Letter",
+   "options": "Newsletter",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_zetf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hns_bulk_lead_details",
+   "fieldtype": "Table",
+   "label": "Hns Bulk Lead Details",
+   "options": "Hns Bulk Lead Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-12-30 11:23:25.283724",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns Lead Bulk Mail",
+ "owner": "hns.rajeev@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

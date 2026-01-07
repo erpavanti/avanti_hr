@@ -1,0 +1,219 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-03 12:13:10.131180",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "transaction_mode",
+  "transaction_category",
+  "about",
+  "column_break_fsww",
+  "employee",
+  "department",
+  "team",
+  "project",
+  "system",
+  "given_by",
+  "source",
+  "column_break_wfol",
+  "posting_date",
+  "section_break_mjet",
+  "criteria",
+  "analytic_value",
+  "column_break_lghu",
+  "remarks",
+  "details",
+  "column_break_oyqm",
+  "points",
+  "rating",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "transaction_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Transaction Mode",
+   "options": "Feedback\nPoint System\nMonetary"
+  },
+  {
+   "fieldname": "transaction_category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Transaction Category",
+   "options": "Positive\nNegative\nNotes"
+  },
+  {
+   "fieldname": "about",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "About",
+   "options": "Employee\nDepartment\nTeam\nProject\nSystem"
+  },
+  {
+   "fieldname": "column_break_fsww",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "depends_on": "eval:doc.about_mode=='Department' ; ",
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "team",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Team",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "depends_on": "eval:doc.about_mode=='Project' ; ",
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Project",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "depends_on": "eval:doc.about_mode=='System' ; ",
+   "fieldname": "system",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "System",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "depends_on": "eval:doc.about_mode=='Employee' ; ",
+   "fieldname": "given_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Given By",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Source",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "fieldname": "column_break_wfol",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "section_break_mjet",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 3,
+   "fieldname": "criteria",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Criteria",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "columns": 1,
+   "fetch_from": "criteria.analytic_value",
+   "fetch_if_empty": 1,
+   "fieldname": "analytic_value",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Analytic Value",
+   "options": "Hns HR Passbook Masters"
+  },
+  {
+   "fieldname": "column_break_lghu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Small Text",
+   "label": "Details"
+  },
+  {
+   "fieldname": "column_break_oyqm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.transaction_mode== 'Point System' ;",
+   "fetch_from": "criteria.points",
+   "fetch_if_empty": 1,
+   "fieldname": "points",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Points"
+  },
+  {
+   "columns": 1,
+   "fetch_from": "criteria.rating",
+   "fieldname": "rating",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Rating"
+  },
+  {
+   "columns": 2,
+   "depends_on": "eval:doc.transaction_mode== 'Monetary' ;",
+   "fetch_from": "criteria.amount",
+   "fieldname": "amount",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Amount"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-03 13:22:26.387727",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns HR Passbook",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

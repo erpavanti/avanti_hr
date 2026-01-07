@@ -1,0 +1,177 @@
+{
+ "actions": [],
+ "allow_copy": 1,
+ "autoname": "naming_series:",
+ "creation": "2024-08-22 14:37:25.140298",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "date",
+  "overtime_hours",
+  "column_break_rbpz",
+  "actual_overtime_hours",
+  "approved_overtime_hours",
+  "section_break_ackd",
+  "company",
+  "column_break_bhny",
+  "department",
+  "column_break_3",
+  "branch",
+  "unmarked_attendance_section",
+  "employees_html",
+  "selected_employees_section",
+  "add_employees",
+  "selected_employees",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "description": "Set filters to fetch employees",
+   "fieldname": "section_break_ackd",
+   "fieldtype": "Section Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_bhny",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "depends_on": "date",
+   "fieldname": "unmarked_attendance_section",
+   "fieldtype": "Section Break",
+   "label": "Select Employees"
+  },
+  {
+   "fieldname": "add_employees",
+   "fieldtype": "Button",
+   "label": "Add Employees"
+  },
+  {
+   "fieldname": "selected_employees",
+   "fieldtype": "Table",
+   "label": "Employee List",
+   "no_copy": 1,
+   "options": "Hns Request Details"
+  },
+  {
+   "fieldname": "employees_html",
+   "fieldtype": "HTML",
+   "label": "Employees HTML",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "selected_employees_section",
+   "fieldtype": "Section Break",
+   "label": "Selected Employees"
+  },
+  {
+   "fieldname": "column_break_rbpz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "overtime_hours",
+   "fieldtype": "Float",
+   "label": "Requested Overtime Hours",
+   "non_negative": 1,
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns OT Request",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "actual_overtime_hours",
+   "fieldtype": "Float",
+   "label": "Actual Overtime Hours",
+   "no_copy": 1,
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "approved_overtime_hours",
+   "fieldtype": "Float",
+   "label": "Approved Overtime Hours",
+   "no_copy": 1,
+   "non_negative": 1,
+   "precision": "2"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "OT-Req-.#####",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "hide_toolbar": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-27 15:36:32.517626",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "HNS HR",
+ "name": "Hns OT Request",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "select": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-09 14:31:11.801610",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "date",
+  "followup_by",
+  "communication_type",
+  "no_show",
+  "designation",
+  "discussion",
+  "add_appointment"
+ ],
+ "fields": [
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "followup_by",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Followup By",
+   "options": "Contact",
+   "reqd": 1
+  },
+  {
+   "fieldname": "communication_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Communication Type",
+   "options": "\nDemo\nPhone call\nEmail\nOnline session\nTelecon\nWhatsApp\nOnsite visit"
+  },
+  {
+   "default": "0",
+   "fieldname": "no_show",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "No Show"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "discussion",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Discussion"
+  },
+  {
+   "fieldname": "add_appointment",
+   "fieldtype": "Link",
+   "label": "Add Appointment",
+   "options": "Appointment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-09-09 14:31:11.801610",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Follow-up Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

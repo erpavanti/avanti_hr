@@ -1,0 +1,30 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2025-03-11 11:26:57.419261",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "javascript": "frappe.query_reports[\"Check In Summary Report\"] = {\r\n\t\"filters\": [\r\n\t\t{\r\n            fieldname: \"month\",\r\n            label: \"Month\",\r\n            fieldtype: \"Select\",\r\n            options: [\r\n                \"January\", \"February\", \"March\", \"April\", \"May\", \"June\",\r\n                \"July\", \"August\", \"September\", \"October\", \"November\", \"December\"\r\n            ],\r\n            reqd: 1\r\n        },\r\n        {\r\n            fieldname: \"year\",\r\n            label: \"Year\",\r\n            fieldtype: \"Int\",\r\n            default: new Date().getFullYear(),\r\n            reqd: 1\r\n        },\r\n        {\r\n            fieldname: \"employee\",\r\n            label: \"Employee\",\r\n            fieldtype: \"Link\",\r\n            options: \"Employee\",\r\n            reqd : 1,\r\n        },\r\n\t]\r\n};",
+ "letter_head": "Gokul 1",
+ "letterhead": null,
+ "modified": "2025-03-11 13:23:58.514875",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Check In Summary Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Hns Employee Checkin Summary",
+ "report_name": "Check In Summary Report",
+ "report_script": "month_mapping = {\r\n    \"January\": 1, \"February\": 2, \"March\": 3, \"April\": 4, \"May\": 5, \"June\": 6,\r\n    \"July\": 7, \"August\": 8, \"September\": 9, \"October\": 10, \"November\": 11, \"December\": 12\r\n}\r\n\r\nmfilter_month = month_mapping.get(filters.month, 1)\r\nmfilter_year = filters.year\r\nmfilter_employee = filters.employee\r\n\r\ndef create_cols(fieldname, label, fieldtype, align, width):\r\n    return {\r\n        \"fieldname\": fieldname,\r\n        \"label\": label,\r\n        \"fieldtype\": fieldtype,\r\n        \"align\": align,\r\n        \"width\": width\r\n    }\r\n\r\nupdate_query = f\"\"\"\r\n    WITH check_summary AS (\r\n        SELECT employee_code, late_in, early_out \r\n        FROM `tabHns Employee Checkin Summary`\r\n        WHERE MONTH(date) = {mfilter_month}\r\n        AND YEAR(date) = {mfilter_year}\r\n        AND employee_code = '{mfilter_employee}'\r\n    )\r\n    SELECT \r\n        employee_code,\r\n        SUM(CASE WHEN late_in > 0 THEN 1 ELSE 0 END) AS late_in,\r\n        SUM(CASE WHEN early_out > 0 THEN 1 ELSE 0 END) AS early_out,\r\n        SUM(CASE WHEN early_out < 0 THEN 1 ELSE 0 END) AS late_out,\r\n        SUM(CASE WHEN late_in < 0 THEN 1 ELSE 0 END) AS early_in\r\n    FROM check_summary\r\n    GROUP BY employee_code\r\n\"\"\"\r\n\r\ndata = frappe.db.sql(update_query, as_dict=True)\r\nfrappe.msgprint(f\"{data}\")\r\n\r\nreport_columns = [\r\n    create_cols(\"employee_code\", \"Employee\", 'Data', 'left', 150),\r\n    create_cols(\"late_in\", \"Late In\", 'Float', 'right', 120),\r\n    create_cols(\"early_out\", \"Early Out\", 'Float', 'right', 120),\r\n    create_cols(\"late_out\", \"Late Out\", 'Float', 'right', 120),\r\n    create_cols(\"early_in\", \"Early In\", 'Float', 'right', 120)\r\n]\r\n\r\nfrappe.response['message'] = (report_columns, data)\r\nfrappe.msgprint(f\"line 49: {frappe.response['message']}\")\r\n",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "autoname": "BPD-.######",
+ "creation": "2023-07-17 14:02:50.888542",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "column_break_ybdym",
+  "biometric_name",
+  "column_break_yb7nr",
+  "punch_fr_date",
+  "update_data",
+  "column_break_pzj4l",
+  "punch_to_date",
+  "get_data",
+  "biometric_detail_section",
+  "details"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "naming_series"
+  },
+  {
+   "fieldname": "column_break_ybdym",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "biometric_name",
+   "fieldtype": "Link",
+   "label": "Biometric Name",
+   "options": "Biometric Master"
+  },
+  {
+   "fieldname": "column_break_yb7nr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "punch_fr_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "fieldname": "update_data",
+   "fieldtype": "Button",
+   "label": "Update Data"
+  },
+  {
+   "fieldname": "column_break_pzj4l",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "punch_to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "get_data",
+   "fieldtype": "Button",
+   "label": "Get Data"
+  },
+  {
+   "fieldname": "biometric_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Biometric Detail"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "options": "Biometric_Punch_Data_Item"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-26 14:50:51.400085",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Biometric_Punch_Data",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

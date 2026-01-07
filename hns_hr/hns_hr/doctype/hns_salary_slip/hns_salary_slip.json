@@ -1,0 +1,404 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-19 13:23:07.412247",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_9qt1",
+  "amended_from",
+  "employee",
+  "employee_name",
+  "company",
+  "column_break_ejdf",
+  "posting_date",
+  "letter_head",
+  "column_break_sqys",
+  "status",
+  "currency",
+  "section_break_pzfa",
+  "payroll_frequency",
+  "start_date",
+  "end_date",
+  "column_break_zjjk",
+  "salary_structure",
+  "manual_payroll_entry",
+  "manual_payroll_item_id",
+  "payment_days_tab",
+  "working_days",
+  "payment_days",
+  "incentive_amount",
+  "earnings_and_deductions_tab",
+  "earnings",
+  "column_break_odff",
+  "deductions",
+  "section_break_tneo",
+  "gross_pay",
+  "pf",
+  "esic",
+  "ptax",
+  "recovery_installment",
+  "column_break_twul",
+  "additional_amt",
+  "additional_amt_2",
+  "additional_amt_3",
+  "additional_amt_4",
+  "additional_amt_5",
+  "column_break_klvo",
+  "deduction_amt",
+  "deduction_amt_2",
+  "deduction_amt_3",
+  "deduction_amt_4",
+  "deduction_amt_5",
+  "net_pay_info_tab",
+  "net_pay",
+  "total_in_words"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_9qt1",
+   "fieldtype": "Section Break",
+   "label": "Employee Info"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Salary Slip",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Read Only",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ejdf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "letter_head",
+   "fieldtype": "Link",
+   "label": "Letter Head",
+   "options": "Letter Head"
+  },
+  {
+   "fieldname": "column_break_sqys",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nSubmitted\nCancelled\nWithheld",
+   "read_only": 1
+  },
+  {
+   "default": "INR",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Currency",
+   "options": "Currency",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_pzfa",
+   "fieldtype": "Section Break",
+   "label": "Payroll Info"
+  },
+  {
+   "fieldname": "payroll_frequency",
+   "fieldtype": "Select",
+   "label": "Payroll Frequency",
+   "options": "\nMonthly\nFortnightly\nBimonthly\nWeekly\nDaily"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "column_break_zjjk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "salary_structure",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Salary Structure",
+   "options": "Salary Structure",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "manual_payroll_entry",
+   "fieldtype": "Link",
+   "label": "Manual Payroll Entry",
+   "options": "Hns Manual Payroll",
+   "read_only": 1
+  },
+  {
+   "fieldname": "manual_payroll_item_id",
+   "fieldtype": "Data",
+   "label": "Manual Payroll Item Id",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_days_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment Days"
+  },
+  {
+   "fieldname": "working_days",
+   "fieldtype": "Float",
+   "label": "Working Days",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_days",
+   "fieldtype": "Float",
+   "label": "Payment Days",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "incentive_amount",
+   "fieldtype": "Float",
+   "label": "Incentive Amount"
+  },
+  {
+   "fieldname": "earnings_and_deductions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Earnings and Deductions"
+  },
+  {
+   "fieldname": "earnings",
+   "fieldtype": "Table",
+   "label": "Earnings",
+   "options": "Hns Salary Detail"
+  },
+  {
+   "fieldname": "column_break_odff",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "deductions",
+   "fieldtype": "Table",
+   "label": "Deductions",
+   "options": "Hns Salary Detail"
+  },
+  {
+   "fieldname": "section_break_tneo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "gross_pay",
+   "fieldtype": "Currency",
+   "label": "Gross Pay",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_twul",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "net_pay_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Net Pay Info"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "net_pay",
+   "fieldtype": "Currency",
+   "label": "Net Pay",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_in_words",
+   "fieldtype": "Data",
+   "label": "Total in words",
+   "length": 240,
+   "read_only": 1
+  },
+  {
+   "fieldname": "pf",
+   "fieldtype": "Float",
+   "label": "PF",
+   "read_only": 1
+  },
+  {
+   "fieldname": "esic",
+   "fieldtype": "Float",
+   "label": "ESIC",
+   "read_only": 1
+  },
+  {
+   "fieldname": "ptax",
+   "fieldtype": "Float",
+   "label": "PTAX",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.additional_amt > 0",
+   "fieldname": "additional_amt",
+   "fieldtype": "Float",
+   "label": "Additional Amt",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_klvo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.additional_amt_2 > 0",
+   "fieldname": "additional_amt_2",
+   "fieldtype": "Float",
+   "label": "Additional Amt 2",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.additional_amt_3 > 0",
+   "fieldname": "additional_amt_3",
+   "fieldtype": "Float",
+   "label": "Additional Amt 3",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.additional_amt_4 > 0",
+   "fieldname": "additional_amt_4",
+   "fieldtype": "Float",
+   "label": "Additional Amt 4",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.additional_amt_5 > 0",
+   "fieldname": "additional_amt_5",
+   "fieldtype": "Float",
+   "label": "Additional Amt 5",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.deduction_amt > 0",
+   "fieldname": "deduction_amt",
+   "fieldtype": "Float",
+   "label": "Deduction Amt",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.deduction_amt_2 > 0",
+   "fieldname": "deduction_amt_2",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 2",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.deduction_amt_3 > 0",
+   "fieldname": "deduction_amt_3",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 3",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.deduction_amt_4 > 0",
+   "fieldname": "deduction_amt_4",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 4",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.deduction_amt_5 > 0",
+   "fieldname": "deduction_amt_5",
+   "fieldtype": "Float",
+   "label": "Deduction Amt 5",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.recovery_installment > 0",
+   "fieldname": "recovery_installment",
+   "fieldtype": "Data",
+   "label": "Recovery Installment",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-12-24 12:32:48.257459",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Salary Slip",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "cancel": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

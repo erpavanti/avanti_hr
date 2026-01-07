@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-25 16:54:43.520981",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_cs7f",
+  "penalty_base",
+  "grace_days",
+  "threshold_minutes",
+  "apply_deduction",
+  "col_break1",
+  "grace_mode",
+  "fraction_of_daily_salary_per_leave",
+  "salary_component"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_cs7f",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "penalty_base",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Penalty Base",
+   "options": "Late In\nEarly Out",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "grace_days",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Grace Days",
+   "non_negative": 1,
+   "precision": "0",
+   "reqd": 1
+  },
+  {
+   "fieldname": "salary_component",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Salary Component",
+   "link_filters": "[[\"Salary Component\",\"type\",\"=\",\"Deduction\"],[\"Salary Component\",\"disabled\",\"=\",0]]",
+   "options": "Salary Component",
+   "reqd": 1
+  },
+  {
+   "default": "Penalty Every Recurrence",
+   "fieldname": "grace_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Grace Mode",
+   "options": "Penalty Every Recurrence\nPenalty Every Time After Threshold\nGrace Penalty After Recurrence",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "fraction_of_daily_salary_per_leave",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Fraction of Daily Salary per Leave",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "threshold_minutes",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Threshold Minutes",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "apply_deduction",
+   "fieldtype": "Check",
+   "label": "Apply for Deduction if Greater Then Threshold Minutes"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-04-15 15:14:50.667698",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Payroll Penalty Detail",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "autoname": "BIOM-.###",
+ "creation": "2023-07-17 14:19:50.820890",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "biometric_name",
+  "disabled",
+  "section_break_yjxiq",
+  "url",
+  "authorization",
+  "section_break_swzu",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "biometric_name",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Biometric Name",
+   "options": "hikvision\nsmartoffice\nsmb\nessl\ncosec\nsmart i",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "section_break_yjxiq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Long Text",
+   "in_list_view": 1,
+   "label": "URL",
+   "reqd": 1
+  },
+  {
+   "description": "Authorization Text Require In Json Format",
+   "fieldname": "authorization",
+   "fieldtype": "Text",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "section_break_swzu",
+   "fieldtype": "Section Break",
+   "label": "Device Details"
+  },
+  {
+   "depends_on": "eval:[\"hikvision\",\"smartoffice\",\"essl\",\"cosec\",\"smart i\"].includes(doc.biometric_name)",
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "items",
+   "no_copy": 1,
+   "options": "Biometric Master Item"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-08 16:01:40.611142",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Biometric Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

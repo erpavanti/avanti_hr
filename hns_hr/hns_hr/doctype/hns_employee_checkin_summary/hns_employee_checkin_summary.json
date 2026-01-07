@@ -1,0 +1,252 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:EMP-CKIN-{employee_code}-{date}",
+ "creation": "2024-08-30 17:28:40.016990",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_pvi8",
+  "employee_code",
+  "shift",
+  "date",
+  "first_in_datetime",
+  "first_in",
+  "last_out_datetime",
+  "last_out",
+  "present_hours",
+  "overtime_hours",
+  "actual_overtime_hours",
+  "approved_overtime_hours",
+  "actual_present_hours",
+  "column_break_ppjm",
+  "employee_name",
+  "company",
+  "log_type",
+  "late_in",
+  "early_out",
+  "short_min",
+  "leave_type",
+  "attendance_id",
+  "is_holiday",
+  "is_absent",
+  "based_on_hns_standard"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_pvi8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Employee",
+   "no_copy": 1,
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "first_in",
+   "fieldtype": "Time",
+   "hidden": 1,
+   "label": "First In Time",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "last_out",
+   "fieldtype": "Time",
+   "hidden": 1,
+   "label": "Last Out Time",
+   "no_copy": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "present_hours",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Present Hours",
+   "no_copy": 1,
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_absent",
+   "fieldtype": "Check",
+   "label": "Is Absent",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "column_break_ppjm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "employee_code.employee_name",
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "log_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Log Type",
+   "no_copy": 1,
+   "options": "\nPresent\nAbsent\nAbsent-Weekly Off\nAbsent-Holiday\nNA",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "late_in",
+   "fieldtype": "Float",
+   "label": "Late In",
+   "no_copy": 1,
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "early_out",
+   "fieldtype": "Float",
+   "label": "Early Out",
+   "no_copy": 1,
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "fieldname": "short_min",
+   "fieldtype": "Float",
+   "label": "Short Min",
+   "no_copy": 1,
+   "precision": "2"
+  },
+  {
+   "fetch_from": "employee_code.company",
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fetch_from": "employee_code.default_shift",
+   "fetch_if_empty": 1,
+   "fieldname": "shift",
+   "fieldtype": "Link",
+   "label": "Shift",
+   "options": "Shift Type"
+  },
+  {
+   "default": "0",
+   "fieldname": "actual_overtime_hours",
+   "fieldtype": "Float",
+   "label": "Actual Overtime Hours",
+   "no_copy": 1,
+   "non_negative": 1,
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "approved_overtime_hours",
+   "fieldtype": "Float",
+   "label": "Approved Overtime Hours",
+   "no_copy": 1,
+   "non_negative": 1,
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "overtime_hours",
+   "fieldtype": "Float",
+   "label": "Requested Overtime Hours",
+   "no_copy": 1,
+   "non_negative": 1,
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attendance_id",
+   "fieldtype": "Link",
+   "label": "Attendance Id",
+   "options": "Attendance",
+   "read_only": 1
+  },
+  {
+   "fieldname": "leave_type",
+   "fieldtype": "Link",
+   "label": "Leave Type",
+   "options": "Leave Type"
+  },
+  {
+   "fieldname": "first_in_datetime",
+   "fieldtype": "Datetime",
+   "label": "First In"
+  },
+  {
+   "fieldname": "last_out_datetime",
+   "fieldtype": "Datetime",
+   "label": "Last Out"
+  },
+  {
+   "default": "0",
+   "description": "<div>If checked, the value will always be re-fetched from Employee Checkin's Attendance Details.</div>",
+   "fieldname": "based_on_hns_standard",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Based on Hns Standard"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_holiday",
+   "fieldtype": "Check",
+   "label": "Is Holiday",
+   "read_only": 1
+  },
+  {
+   "fieldname": "actual_present_hours",
+   "fieldtype": "Float",
+   "label": "Actual Present Hours",
+   "precision": "2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-06-27 11:23:08.975737",
+ "modified_by": "Administrator",
+ "module": "HNS HR",
+ "name": "Hns Employee Checkin Summary",
+ "naming_rule": "Expression",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
